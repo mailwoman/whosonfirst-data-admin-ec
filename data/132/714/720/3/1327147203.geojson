@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.12606,-3.45816,-79.08606,-3.41816",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552794030513: \"91fdc568-e903-4f79-91e0-7f3e10e71c8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3655777
+        "gn:id":3655777,
+        "ovtr:id":"91fdc568-e903-4f79-91e0-7f3e10e71c8b"
     },
     "wof:country":"EC",
     "wof:geomhash":"df4c94c73215bf0b516f2b27b1898305",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327147203,
-    "wof:lastmodified":1566583818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hornillas",
     "wof:parent_id":1108570853,
     "wof:placetype":"locality",

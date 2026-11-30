@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.36261,-0.32557,-78.32261,-0.28557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366136778130: \"22094e20-b75c-463b-8528-e0f1916c38d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8522043
+        "gn:id":8522043,
+        "ovtr:id":"22094e20-b75c-463b-8528-e0f1916c38d7"
     },
     "wof:country":"EC",
     "wof:geomhash":"a709b8cc8326cbca1814cc6e93c6aecb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226812395,
-    "wof:lastmodified":1566584679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Inga Bayo",
     "wof:parent_id":421188131,
     "wof:placetype":"locality",

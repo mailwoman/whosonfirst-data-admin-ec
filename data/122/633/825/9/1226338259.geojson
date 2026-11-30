@@ -26,6 +26,12 @@
     "lbl:bbox":"-79.59999,-0.07997,-79.55999,-0.03997",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041502079935: \"d74e1156-a34f-41b8-8769-3638f9516dad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472348
+        "gn:id":8472348,
+        "ovtr:id":"d74e1156-a34f-41b8-8769-3638f9516dad"
     },
     "wof:country":"EC",
     "wof:geomhash":"12778ed1360c5882ec3c6be1b9ab52c9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226338259,
-    "wof:lastmodified":1566584694,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Miguel de Guabal",
     "wof:parent_id":1108570759,
     "wof:placetype":"locality",

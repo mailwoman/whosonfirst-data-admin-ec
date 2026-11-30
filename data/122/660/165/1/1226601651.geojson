@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.12278,-0.36748,-79.08278,-0.32748",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973607047181: \"686c7489-3b52-4437-a5da-27e1e4fa2bc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472489
+        "gn:id":8472489,
+        "ovtr:id":"686c7489-3b52-4437-a5da-27e1e4fa2bc5"
     },
     "wof:country":"EC",
     "wof:geomhash":"ce85462efd90c9e48fafd3cf72f5e203",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226601651,
-    "wof:lastmodified":1566584700,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedro del Malicia",
     "wof:parent_id":421190535,
     "wof:placetype":"locality",

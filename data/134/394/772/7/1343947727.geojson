@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.2296,1.03784,-79.1896,1.07784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297234743934: \"8c50e87f-da5f-409c-9f94-65863a600cbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3650316
+        "gn:id":3650316,
+        "ovtr:id":"8c50e87f-da5f-409c-9f94-65863a600cbc"
     },
     "wof:country":"EC",
     "wof:geomhash":"26247ef452b27f220185bd02a7ff8025",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343947727,
-    "wof:lastmodified":1566583938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vainilla",
     "wof:parent_id":1108569317,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.11777,0.09174,-78.07777,0.13174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356471577239: \"cf4f60b7-64fe-4501-ac45-158c1e37afef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3653935
+        "gn:id":3653935,
+        "ovtr:id":"cf4f60b7-64fe-4501-ac45-158c1e37afef"
     },
     "wof:country":"EC",
     "wof:geomhash":"b17f2a015820483c4f83de9a56dcde38",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310464999,
-    "wof:lastmodified":1566584328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muyurcu",
     "wof:parent_id":421197049,
     "wof:placetype":"locality",

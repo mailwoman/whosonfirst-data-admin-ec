@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.34385,0.23926,-78.30385,0.27926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843849586429: \"cf0197eb-e8ba-41d0-bebf-055351311596\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8470592
+        "gn:id":8470592,
+        "ovtr:id":"cf0197eb-e8ba-41d0-bebf-055351311596"
     },
     "wof:country":"EC",
     "wof:geomhash":"d43fe588de46fb064dd33f08396d1529",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343936041,
-    "wof:lastmodified":1566583935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quillopamba",
     "wof:parent_id":421171751,
     "wof:placetype":"locality",

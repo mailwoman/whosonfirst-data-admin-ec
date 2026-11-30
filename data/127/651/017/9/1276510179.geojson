@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.60302,0.19676,-78.56302,0.23676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935177087945: \"6a52651d-ee02-4f48-a04a-3c7bd23d3d88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8470556
+        "gn:id":8470556,
+        "ovtr:id":"6a52651d-ee02-4f48-a04a-3c7bd23d3d88"
     },
     "wof:country":"EC",
     "wof:geomhash":"74404f834911990554f2509ac72a6b70",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276510179,
-    "wof:lastmodified":1566584098,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Carlos de Palma Real",
     "wof:parent_id":421188131,
     "wof:placetype":"locality",

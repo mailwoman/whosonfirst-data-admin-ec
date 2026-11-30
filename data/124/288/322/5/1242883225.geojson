@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.81742,-3.09633,-78.77742,-3.05633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973866546193: \"96b2f2da-5725-44b3-b41f-9dd038a1d221\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3658543
+        "gn:id":3658543,
+        "ovtr:id":"96b2f2da-5725-44b3-b41f-9dd038a1d221"
     },
     "wof:country":"EC",
     "wof:geomhash":"b036b319cd6795dda9a8e788eb1618ed",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242883225,
-    "wof:lastmodified":1566584544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cutchil",
     "wof:parent_id":1108572789,
     "wof:placetype":"locality",

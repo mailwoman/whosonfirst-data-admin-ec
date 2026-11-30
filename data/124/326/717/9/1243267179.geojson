@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.87,-2.90333,-78.83,-2.86333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868912048492: \"01bd50e3-e4f8-4da1-bade-df8e96b0a82c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3657425
+        "gn:id":3657425,
+        "ovtr:id":"01bd50e3-e4f8-4da1-bade-df8e96b0a82c"
     },
     "wof:country":"EC",
     "wof:geomhash":"0c3735fc4a49038d66c3285d638adbf9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243267179,
-    "wof:lastmodified":1566584609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Habaspamba",
     "wof:parent_id":1108569603,
     "wof:placetype":"locality",

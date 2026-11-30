@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.62894,-3.55641,-78.58894,-3.51641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117286581913: \"349d5517-2f16-4f82-98b9-55b53b07f164\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3760286
+        "gn:id":3760286,
+        "ovtr:id":"349d5517-2f16-4f82-98b9-55b53b07f164"
     },
     "wof:country":"EC",
     "wof:geomhash":"a0157cfbfee5a9c58df4cd06093935f5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276746119,
-    "wof:lastmodified":1566584090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Centro Shuara Kunchaim",
     "wof:parent_id":1108569641,
     "wof:placetype":"locality",

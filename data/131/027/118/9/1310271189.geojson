@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.12551,-0.01613,-78.08551,0.02387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988812847000: \"210c2c31-e56c-40c9-aed3-9fe3597f100f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8521984
+        "gn:id":8521984,
+        "ovtr:id":"210c2c31-e56c-40c9-aed3-9fe3597f100f"
     },
     "wof:country":"EC",
     "wof:geomhash":"813e1880d14575380cdc1bd9fc202001",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310271189,
-    "wof:lastmodified":1566584359,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Convalescencia",
     "wof:parent_id":421197049,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.13173,-3.46856,-79.09173,-3.42856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889665754878: \"292a0e63-ce84-4001-8a50-ec13250f5985\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3652591
+        "gn:id":3652591,
+        "ovtr:id":"292a0e63-ce84-4001-8a50-ec13250f5985"
     },
     "wof:country":"EC",
     "wof:geomhash":"959663cde6c1199ebac8fc69053589e9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310408767,
-    "wof:lastmodified":1566584337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Putupano",
     "wof:parent_id":1108570853,
     "wof:placetype":"locality",

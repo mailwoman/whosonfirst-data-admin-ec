@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.10964,-2.60593,-77.06964,-2.56593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295501088263: \"eb5b60cb-5e12-4fce-a036-cc1d18706f88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3828970
+        "gn:id":3828970,
+        "ovtr:id":"eb5b60cb-5e12-4fce-a036-cc1d18706f88"
     },
     "wof:country":"EC",
     "wof:geomhash":"34a82c6a021d4d0a4bff53c72daf2827",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276951259,
-    "wof:lastmodified":1566584110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuchints",
     "wof:parent_id":421191241,
     "wof:placetype":"locality",

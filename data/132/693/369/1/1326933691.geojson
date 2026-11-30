@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.00333,-3.08667,-78.96333,-3.04667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673921183971: \"45fe7edd-1e90-4ff6-9a96-0a0375193d81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3659606
+        "gn:id":3659606,
+        "ovtr:id":"45fe7edd-1e90-4ff6-9a96-0a0375193d81"
     },
     "wof:country":"EC",
     "wof:geomhash":"6dd59c118273a73116599e6154edfdfb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326933691,
-    "wof:lastmodified":1566583807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caspi-Corral",
     "wof:parent_id":421185495,
     "wof:placetype":"locality",

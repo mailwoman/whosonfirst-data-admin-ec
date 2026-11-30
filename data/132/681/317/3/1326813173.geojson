@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.46239,-2.76822,-77.42239,-2.72822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364871972319: \"ca67a311-9fbd-41f0-9e41-971c328a4298\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3828983
+        "gn:id":3828983,
+        "ovtr:id":"ca67a311-9fbd-41f0-9e41-971c328a4298"
     },
     "wof:country":"EC",
     "wof:geomhash":"244b66856807052a75025e1a833572fe",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326813173,
-    "wof:lastmodified":1566583795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iniayu",
     "wof:parent_id":421191241,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.49357,-2.57239,-77.45357,-2.53239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276478710541: \"9b5378b8-91a5-4073-b123-ab46959879c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3828961
+        "gn:id":3828961,
+        "ovtr:id":"9b5378b8-91a5-4073-b123-ab46959879c7"
     },
     "wof:country":"EC",
     "wof:geomhash":"3d4a98d2ce796aea66c26690c790f929",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343928079,
-    "wof:lastmodified":1566583929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tutinentza",
     "wof:parent_id":421191241,
     "wof:placetype":"locality",

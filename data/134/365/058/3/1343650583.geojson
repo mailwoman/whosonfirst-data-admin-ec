@@ -29,6 +29,12 @@
     "lbl:bbox":"-80.05333,-1.37,-80.01333,-1.33",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352509077343: \"76ae1990-019a-4d7c-a59f-ac585614e5d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3658275
+        "gn:id":3658275,
+        "ovtr:id":"76ae1990-019a-4d7c-a59f-ac585614e5d6"
     },
     "wof:country":"EC",
     "wof:geomhash":"de4bf50b87da717e27e48b9b85bb3ef8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343650583,
-    "wof:lastmodified":1566583877,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Deshecho",
     "wof:parent_id":1108567949,
     "wof:placetype":"locality",

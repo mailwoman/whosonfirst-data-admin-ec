@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.94039,-2.56023,-78.90039,-2.52023",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685666432189: \"e83988f5-8032-41d0-b993-48c639645b4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3651063
+        "gn:id":3651063,
+        "ovtr:id":"e83988f5-8032-41d0-b993-48c639645b4b"
     },
     "wof:country":"EC",
     "wof:geomhash":"36b3b280e69fe7612875f6cf6f7b6bff",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360085867,
-    "wof:lastmodified":1566584399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sigsihuaycu",
     "wof:parent_id":421195597,
     "wof:placetype":"locality",

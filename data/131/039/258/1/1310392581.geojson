@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.75333,-4.27,-79.71333,-4.23",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399443421084: \"820971c6-2f2e-4f78-8526-3c029443845c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3658841
+        "gn:id":3658841,
+        "ovtr:id":"820971c6-2f2e-4f78-8526-3c029443845c"
     },
     "wof:country":"EC",
     "wof:geomhash":"6eb3010d29334d452fa28284ceb105a0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310392581,
-    "wof:lastmodified":1566584354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Copradia",
     "wof:parent_id":1108572851,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.79889,-2.80636,-78.75889,-2.76636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985897113145: \"eb750c53-886a-4c74-ad6c-13cc17fe076b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3653221
+        "gn:id":3653221,
+        "ovtr:id":"eb750c53-886a-4c74-ad6c-13cc17fe076b"
     },
     "wof:country":"EC",
     "wof:geomhash":"4c59a220ada21bb9e10a73b8c976de1f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327336883,
-    "wof:lastmodified":1566583828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Picincay",
     "wof:parent_id":421193503,
     "wof:placetype":"locality",

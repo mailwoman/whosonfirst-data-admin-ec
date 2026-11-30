@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.44647,-0.27421,-76.40647,-0.23421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342434354474: \"d14c6774-4f8d-4fd9-a712-c037f53b9c1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3651588
+        "gn:id":3651588,
+        "ovtr:id":"d14c6774-4f8d-4fd9-a712-c037f53b9c1a"
     },
     "wof:country":"EC",
     "wof:geomhash":"1f5d0f4c33dd56a0906c4ef6e26fbd27",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310458443,
-    "wof:lastmodified":1566584357,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pablo de Kantesiya",
     "wof:parent_id":1108572739,
     "wof:placetype":"locality",

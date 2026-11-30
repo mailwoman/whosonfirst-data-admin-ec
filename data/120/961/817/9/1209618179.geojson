@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.74284,-2.76173,-78.70284,-2.72173",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433586918043: \"127afa27-8567-481e-b8fb-612eb72985a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3658409
+        "gn:id":3658409,
+        "ovtr:id":"127afa27-8567-481e-b8fb-612eb72985a6"
     },
     "wof:country":"EC",
     "wof:geomhash":"c3d20568f3a8f341aadd02df49a31440",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209618179,
-    "wof:lastmodified":1566584203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dugdug",
     "wof:parent_id":85632261,
     "wof:placetype":"locality",

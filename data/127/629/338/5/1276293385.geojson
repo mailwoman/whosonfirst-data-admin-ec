@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.90361,-4.08472,-78.86361,-4.04472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231092384187: \"66b42db5-7d7e-40da-a5bf-2d688e8f0d44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3746443
+        "gn:id":3746443,
+        "ovtr:id":"66b42db5-7d7e-40da-a5bf-2d688e8f0d44"
     },
     "wof:country":"EC",
     "wof:geomhash":"bd07f3584463e1d5b779d83580df1418",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276293385,
-    "wof:lastmodified":1566584094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tzunantza Alto",
     "wof:parent_id":421182449,
     "wof:placetype":"locality",

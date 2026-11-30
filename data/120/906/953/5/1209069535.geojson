@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.22779,-0.05439,-78.18779,-0.01439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243608471285: \"b845e9a4-6807-4a2a-ae76-1ea7d4187a7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8521991
+        "gn:id":8521991,
+        "ovtr:id":"b845e9a4-6807-4a2a-ae76-1ea7d4187a7a"
     },
     "wof:country":"EC",
     "wof:geomhash":"e01c603c2cbb046552c8b8aaf10a9faf",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209069535,
-    "wof:lastmodified":1566584170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quijuarchupa",
     "wof:parent_id":85632261,
     "wof:placetype":"locality",

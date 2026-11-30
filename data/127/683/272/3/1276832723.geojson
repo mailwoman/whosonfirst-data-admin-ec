@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.1259,-0.07652,-78.0859,-0.03652",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012328004376: \"5c5f7c03-570f-4bb8-9a96-2b4d1c7b6c32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8521987
+        "gn:id":8521987,
+        "ovtr:id":"5c5f7c03-570f-4bb8-9a96-2b4d1c7b6c32"
     },
     "wof:country":"EC",
     "wof:geomhash":"5c334ba070f5461cfc3f74c736f45bf9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276832723,
-    "wof:lastmodified":1566584136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Totorapugru",
     "wof:parent_id":421197049,
     "wof:placetype":"locality",

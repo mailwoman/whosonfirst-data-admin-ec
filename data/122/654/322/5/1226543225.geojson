@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.05155,-3.00543,-79.01155,-2.96543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110245838502: \"5a0217e7-bb7f-48bf-b158-d6672e489a81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3659366
+        "gn:id":3659366,
+        "ovtr:id":"5a0217e7-bb7f-48bf-b158-d6672e489a81"
     },
     "wof:country":"EC",
     "wof:geomhash":"305edbf57f017cf474c555ccc2e5b00d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226543225,
-    "wof:lastmodified":1566584746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chauliayacu",
     "wof:parent_id":421185495,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-79.53551,-0.58278,-79.49551,-0.54278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006531798110: \"65cb4bc6-eb93-42ec-bb4e-de48fce9513a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471918
+        "gn:id":8471918,
+        "ovtr:id":"65cb4bc6-eb93-42ec-bb4e-de48fce9513a"
     },
     "wof:country":"EC",
     "wof:geomhash":"e1a89613c34e9e841f5c943f4d25ae87",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209533767,
-    "wof:lastmodified":1566584164,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Veinticineo",
     "wof:parent_id":85632261,
     "wof:placetype":"locality",

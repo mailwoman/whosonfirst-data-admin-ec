@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.64602,-0.50823,-79.60602,-0.46823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469361317165: \"4a81b71d-1f74-453e-9fdb-3b33984a7a08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472274
+        "gn:id":8472274,
+        "ovtr:id":"4a81b71d-1f74-453e-9fdb-3b33984a7a08"
     },
     "wof:country":"EC",
     "wof:geomhash":"6ff3ee5d8d374158dc3a785d82c306cd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309776947,
-    "wof:lastmodified":1566584427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alejandrino Velasco",
     "wof:parent_id":1108569025,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.61907,-0.81128,-78.57907,-0.77128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493298796996: \"b4a7842e-3f8e-4b06-bfc7-b72fc35393a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3656354
+        "gn:id":3656354,
+        "ovtr:id":"b4a7842e-3f8e-4b06-bfc7-b72fc35393a4"
     },
     "wof:country":"EC",
     "wof:geomhash":"bbc5856b1b272f24de115a3b0f01e3ed",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293313907,
-    "wof:lastmodified":1566583988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumipamba de Espinoza",
     "wof:parent_id":421182157,
     "wof:placetype":"locality",

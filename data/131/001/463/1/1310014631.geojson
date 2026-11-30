@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.03667,-3.18667,-78.99667,-3.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069672846651: \"174bfafa-1177-419a-b279-a680e0b95f41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3650602
+        "gn:id":3650602,
+        "ovtr:id":"174bfafa-1177-419a-b279-a680e0b95f41"
     },
     "wof:country":"EC",
     "wof:geomhash":"51360da8c1521b3dc2324f169b9c1bc0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310014631,
-    "wof:lastmodified":1566584352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tocadel",
     "wof:parent_id":1108572789,
     "wof:placetype":"locality",

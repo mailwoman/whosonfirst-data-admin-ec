@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.00333,-2.97,-78.96333,-2.93",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242905204339: \"015afb30-a0ad-4ec9-b374-40680ebb55e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3654010
+        "gn:id":3654010,
+        "ovtr:id":"015afb30-a0ad-4ec9-b374-40680ebb55e9"
     },
     "wof:country":"EC",
     "wof:geomhash":"1fc9939e384a98a0ee2f538c8adeb2e2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259395457,
-    "wof:lastmodified":1566584623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Morocho-quigua",
     "wof:parent_id":421185495,
     "wof:placetype":"locality",

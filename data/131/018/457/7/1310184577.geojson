@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.25032,-0.70179,-79.21032,-0.66179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265573117034: \"975fe39d-cd9c-4f5f-9013-dbfed2c65a1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471962
+        "gn:id":8471962,
+        "ovtr:id":"975fe39d-cd9c-4f5f-9013-dbfed2c65a1d"
     },
     "wof:country":"EC",
     "wof:geomhash":"20617d7a5cbf3785acb243322f057959",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310184577,
-    "wof:lastmodified":1566584362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gonzalez Suarez",
     "wof:parent_id":421189215,
     "wof:placetype":"locality",

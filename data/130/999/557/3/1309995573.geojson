@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.5698,0.26111,-79.5298,0.30111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473101488870: \"62673c32-a542-4c1e-ab63-2cb5cfa7349b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8470067
+        "gn:id":8470067,
+        "ovtr:id":"62673c32-a542-4c1e-ab63-2cb5cfa7349b"
     },
     "wof:country":"EC",
     "wof:geomhash":"aa1d475669b0eb8f5e1b2b8b59360323",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309995573,
-    "wof:lastmodified":1566584425,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Roque Arenanga",
     "wof:parent_id":1108571921,
     "wof:placetype":"locality",

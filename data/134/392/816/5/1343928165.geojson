@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.28674,-2.80544,-77.24674,-2.76544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438706027678: \"08f43a31-1742-4da0-842c-d4e974257e8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3828990
+        "gn:id":3828990,
+        "ovtr:id":"08f43a31-1742-4da0-842c-d4e974257e8b"
     },
     "wof:country":"EC",
     "wof:geomhash":"0f80e3c764898542689e0a1284f32a61",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343928165,
-    "wof:lastmodified":1566583928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Situche Civil",
     "wof:parent_id":421191241,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.00657,-2.81511,-78.96657,-2.77511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097564546471: \"26a0fc44-86ba-4c89-aacc-6f07a8b0fd77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3655480
+        "gn:id":3655480,
+        "ovtr:id":"26a0fc44-86ba-4c89-aacc-6f07a8b0fd77"
     },
     "wof:country":"EC",
     "wof:geomhash":"170ea71b952e9263c8dcabb91c749135",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209013409,
-    "wof:lastmodified":1566584167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jatupamba",
     "wof:parent_id":85632261,
     "wof:placetype":"locality",

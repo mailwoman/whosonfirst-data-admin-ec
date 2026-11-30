@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.08667,-4.13667,-80.04667,-4.09667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780332403790: \"e1a40399-84d6-4fe9-b370-df738d1884f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3655375
+        "gn:id":3655375,
+        "ovtr:id":"e1a40399-84d6-4fe9-b370-df738d1884f3"
     },
     "wof:country":"EC",
     "wof:geomhash":"e6d5a58781d2ad12df307c6eab3c69b0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309892783,
-    "wof:lastmodified":1566584446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Juripilaca",
     "wof:parent_id":421195603,
     "wof:placetype":"locality",

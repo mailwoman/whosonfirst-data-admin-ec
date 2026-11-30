@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.92145,-3.05011,-78.88145,-3.01011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465920091894: \"528b949e-6078-4777-ba80-d82c1d2c0a2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3652625
+        "gn:id":3652625,
+        "ovtr:id":"528b949e-6078-4777-ba80-d82c1d2c0a2d"
     },
     "wof:country":"EC",
     "wof:geomhash":"1cfb0c30681952248680e1859f70d19e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326638945,
-    "wof:lastmodified":1566583848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Punto Hacienda",
     "wof:parent_id":421185495,
     "wof:placetype":"locality",

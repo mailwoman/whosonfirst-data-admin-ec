@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.78036,-0.90525,-77.74036,-0.86525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588943209186: \"ceb5d651-de95-4acf-b127-062242096675\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472099
+        "gn:id":8472099,
+        "ovtr:id":"ceb5d651-de95-4acf-b127-062242096675"
     },
     "wof:country":"EC",
     "wof:geomhash":"c731609bf6a6e213b078798b9966fa80",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1192987051,
-    "wof:lastmodified":1566584263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porotoyacu",
     "wof:parent_id":1108567669,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.07896,0.93514,-79.03896,0.97514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352897196240: \"1c94b35a-f2ea-4286-8fe1-1e8ed48a2e5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3660651
+        "gn:id":3660651,
+        "ovtr:id":"1c94b35a-f2ea-4286-8fe1-1e8ed48a2e5a"
     },
     "wof:country":"EC",
     "wof:geomhash":"6655dabcedd89e683f198093ff567a25",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293379703,
-    "wof:lastmodified":1566583993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anchayacu",
     "wof:parent_id":1108569287,
     "wof:placetype":"locality",

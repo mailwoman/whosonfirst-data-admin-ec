@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.65186,-2.6822,-78.61186,-2.6422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8026622742718: \"234c81f2-2ba8-4396-b99c-af3896a1e7c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3657572
+        "gn:id":3657572,
+        "ovtr:id":"234c81f2-2ba8-4396-b99c-af3896a1e7c4"
     },
     "wof:country":"EC",
     "wof:geomhash":"af58e78d3992ea464bee81bfcb2fb783",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243463345,
-    "wof:lastmodified":1566584563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guarainac",
     "wof:parent_id":421193503,
     "wof:placetype":"locality",

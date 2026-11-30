@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.32332,-2.63139,-80.28332,-2.59139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397446236899: \"6284ee19-64ad-417c-b6e2-fc02cb27dcad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3652747
+        "gn:id":3652747,
+        "ovtr:id":"6284ee19-64ad-417c-b6e2-fc02cb27dcad"
     },
     "wof:country":"EC",
     "wof:geomhash":"27e3f2c94966dd618d8a6c39ba126aab",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310695753,
-    "wof:lastmodified":1566584384,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto de El Morro",
     "wof:parent_id":421175423,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.8344,-3.07331,-78.7944,-3.03331",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623010664873: \"0fd80c43-9d02-42fd-b78b-4cf547b75cd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3650468
+        "gn:id":3650468,
+        "ovtr:id":"0fd80c43-9d02-42fd-b78b-4cf547b75cd2"
     },
     "wof:country":"EC",
     "wof:geomhash":"6c9b1a6e1707fb5c485fc9b51f332d8c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293213459,
-    "wof:lastmodified":1566584065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tullapamba",
     "wof:parent_id":1108572789,
     "wof:placetype":"locality",

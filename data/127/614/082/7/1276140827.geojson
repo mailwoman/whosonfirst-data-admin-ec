@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.86348,0.96004,-78.82348,1.00004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207887064567: \"91c84488-168f-4f84-a6a7-8149bd748af1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3653836
+        "gn:id":3653836,
+        "ovtr:id":"91c84488-168f-4f84-a6a7-8149bd748af1"
     },
     "wof:country":"EC",
     "wof:geomhash":"11d7ef8676d28f631f4c5eac8cd853b8",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276140827,
-    "wof:lastmodified":1566584121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Negrita",
     "wof:parent_id":421171763,
     "wof:placetype":"locality",

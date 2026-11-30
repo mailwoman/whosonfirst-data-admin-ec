@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.79673,-2.88797,-78.75673,-2.84797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984699360163: \"01c0c749-7b0a-4138-b046-4459824c52e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3660038
+        "gn:id":3660038,
+        "ovtr:id":"01c0c749-7b0a-4138-b046-4459824c52e8"
     },
     "wof:country":"EC",
     "wof:geomhash":"cbff912a3339ef9d884ec6b0e7072027",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344159959,
-    "wof:lastmodified":1566583901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulcay",
     "wof:parent_id":1108569603,
     "wof:placetype":"locality",

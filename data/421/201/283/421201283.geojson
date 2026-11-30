@@ -13,6 +13,13 @@
     "lbl:bbox":"-79.68079,0.90633,-79.64079,0.94633",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3657990: \"Esmeraldas\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3657990"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.7,
@@ -332,7 +339,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3652881,
+        "gn:id":3657990,
         "gp:id":375737,
         "qs_pg:id":1342124,
         "wd:id":"Q149955"
@@ -350,7 +357,7 @@
         }
     ],
     "wof:id":421201283,
-    "wof:lastmodified":1690875641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esmeraldas",
     "wof:parent_id":1108569317,
     "wof:placetype":"locality",

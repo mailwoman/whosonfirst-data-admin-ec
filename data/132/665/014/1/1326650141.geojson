@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.6064,-3.42137,-79.5664,-3.38137",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639660424775: \"9c7065e4-3511-4b0a-8535-8d49670ce7a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3650535
+        "gn:id":3650535,
+        "ovtr:id":"9c7065e4-3511-4b0a-8535-8d49670ce7a6"
     },
     "wof:country":"EC",
     "wof:geomhash":"6753a621243261b598bb1b63c3d52969",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326650141,
-    "wof:lastmodified":1566583854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tranca Loma",
     "wof:parent_id":1108568543,
     "wof:placetype":"locality",

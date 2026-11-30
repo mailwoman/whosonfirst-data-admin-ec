@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.42986,-0.87217,-79.38986,-0.83217",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590359853810: \"c3ad6a40-c885-48cf-9b07-22248487f705\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471931
+        "gn:id":8471931,
+        "ovtr:id":"c3ad6a40-c885-48cf-9b07-22248487f705"
     },
     "wof:country":"EC",
     "wof:geomhash":"8b262860f6287b2c262ad1c278ad292f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309782347,
-    "wof:lastmodified":1566584434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rio Lulu",
     "wof:parent_id":421189215,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.78667,-0.77,-78.74667,-0.73",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847656171849: \"b3d854c2-7cae-4f66-854e-5e91bd0c6a27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3657466
+        "gn:id":3657466,
+        "ovtr:id":"b3d854c2-7cae-4f66-854e-5e91bd0c6a27"
     },
     "wof:country":"EC",
     "wof:geomhash":"6910ac0addf7187cbdda5c68e1907c03",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276325747,
-    "wof:lastmodified":1566584104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gueingopana",
     "wof:parent_id":421182157,
     "wof:placetype":"locality",

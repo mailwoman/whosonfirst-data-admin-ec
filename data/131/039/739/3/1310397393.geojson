@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.80695,-0.84856,-78.76695,-0.80856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659517211435: \"9394b8f7-87b1-43ad-95c5-df6759953565\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472786
+        "gn:id":8472786,
+        "ovtr:id":"9394b8f7-87b1-43ad-95c5-df6759953565"
     },
     "wof:country":"EC",
     "wof:geomhash":"71dfa767def3b2e563da147e2274393f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310397393,
-    "wof:lastmodified":1566584353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llamahuasi",
     "wof:parent_id":421184855,
     "wof:placetype":"locality",

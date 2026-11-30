@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.21563,-3.23641,-79.17563,-3.19641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157688545055: \"3f8d24bb-aa1c-4889-a8b1-5794497c87bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3659915
+        "gn:id":3659915,
+        "ovtr:id":"3f8d24bb-aa1c-4889-a8b1-5794497c87bd"
     },
     "wof:country":"EC",
     "wof:geomhash":"1997f5d121d0d730657667947d59b11a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293393161,
-    "wof:lastmodified":1566584000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caledonias",
     "wof:parent_id":1108569491,
     "wof:placetype":"locality",

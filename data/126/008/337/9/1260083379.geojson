@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.19882,-3.15183,-79.15882,-3.11183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996019853546: \"1d3e84ec-c769-420e-b7e3-013f48a69cab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3657687
+        "gn:id":3657687,
+        "ovtr:id":"1d3e84ec-c769-420e-b7e3-013f48a69cab"
     },
     "wof:country":"EC",
     "wof:geomhash":"7611f0a798753defa2629ec333b9cbd5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260083379,
-    "wof:lastmodified":1566584285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guagrin",
     "wof:parent_id":1108569491,
     "wof:placetype":"locality",

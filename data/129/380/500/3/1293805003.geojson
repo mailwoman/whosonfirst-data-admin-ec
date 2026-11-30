@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.86578,-0.88104,-78.82578,-0.84104",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522475135215: \"2527a778-db12-49fd-b030-e2a827a5f838\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3657606
+        "gn:id":3657606,
+        "ovtr:id":"2527a778-db12-49fd-b030-e2a827a5f838"
     },
     "wof:country":"EC",
     "wof:geomhash":"b353ca8dca1f04aa2e32f3c480f554e2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293805003,
-    "wof:lastmodified":1566584056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guangaje",
     "wof:parent_id":421185497,
     "wof:placetype":"locality",

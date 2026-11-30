@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.67,-2.78667,-78.63,-2.74667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972519961415: \"80af5175-fa5d-466f-9f8d-f118f02be0af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3659954
+        "gn:id":3659954,
+        "ovtr:id":"80af5175-fa5d-466f-9f8d-f118f02be0af"
     },
     "wof:country":"EC",
     "wof:geomhash":"82b654ba9f79d432a578ac90a3392e62",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226055623,
-    "wof:lastmodified":1566584697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caiguas",
     "wof:parent_id":1108572697,
     "wof:placetype":"locality",

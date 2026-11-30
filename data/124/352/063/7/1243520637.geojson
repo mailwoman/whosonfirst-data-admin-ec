@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.33894,-0.18221,-78.29894,-0.14221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579037610515: \"62445b3c-6e53-427a-b561-596b34cad9ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3650040
+        "gn:id":3650040,
+        "ovtr:id":"62445b3c-6e53-427a-b561-596b34cad9ba"
     },
     "wof:country":"EC",
     "wof:geomhash":"9edae3dc4633c0e4d7e53a0e8d6c85de",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243520637,
-    "wof:lastmodified":1566584538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yarugui",
     "wof:parent_id":421188131,
     "wof:placetype":"locality",

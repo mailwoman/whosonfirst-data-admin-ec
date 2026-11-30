@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.78579,-1.74739,-78.74579,-1.70739",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156079028162: \"58c9beaa-3252-4549-a074-45eb2cd61db7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3654775
+        "gn:id":3654775,
+        "ovtr:id":"58c9beaa-3252-4549-a074-45eb2cd61db7"
     },
     "wof:country":"EC",
     "wof:geomhash":"f9242f617618022b25ef12c291071b88",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276972901,
-    "wof:lastmodified":1566584143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leonpug",
     "wof:parent_id":421194443,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-78.55295,-3.55444,-78.51295,-3.51444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809905414166: \"0e5b47d1-97e1-42f5-af65-d9f3612bc51c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3760289
+        "gn:id":3760289,
+        "ovtr:id":"0e5b47d1-97e1-42f5-af65-d9f3612bc51c"
     },
     "wof:country":"EC",
     "wof:geomhash":"09399658c261a46b4545e02e675c1e07",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343840777,
-    "wof:lastmodified":1566583914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chuchumbleza",
     "wof:parent_id":1108569641,
     "wof:placetype":"locality",

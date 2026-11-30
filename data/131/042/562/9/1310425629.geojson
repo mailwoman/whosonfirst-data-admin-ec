@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.57587,-3.37326,-79.53587,-3.33326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765676788669: \"49c867ab-53ec-48c2-a415-3f090adcd721\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3650436
+        "gn:id":3650436,
+        "ovtr:id":"49c867ab-53ec-48c2-a415-3f090adcd721"
     },
     "wof:country":"EC",
     "wof:geomhash":"225ce72125a58742b016ac1e734c0c61",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310425629,
-    "wof:lastmodified":1566584356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tunuyunga",
     "wof:parent_id":421184733,
     "wof:placetype":"locality",

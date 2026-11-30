@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.79556,-2.82599,-78.75556,-2.78599",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822710301861: \"1ca71f8a-8619-4032-834e-87a6fd634693\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3649899
+        "gn:id":3649899,
+        "ovtr:id":"1ca71f8a-8619-4032-834e-87a6fd634693"
     },
     "wof:country":"EC",
     "wof:geomhash":"c00a7264fc1ce7570203ce12003f0abe",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242590501,
-    "wof:lastmodified":1566584554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhiumir",
     "wof:parent_id":421193503,
     "wof:placetype":"locality",

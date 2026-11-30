@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.00837,-2.94793,-78.96837,-2.90793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808075498352: \"31692bef-0021-4b46-bf6e-a2047365511b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3659273
+        "gn:id":3659273,
+        "ovtr:id":"31692bef-0021-4b46-bf6e-a2047365511b"
     },
     "wof:country":"EC",
     "wof:geomhash":"a0bb3eeefa687d7ab4650e1ab08e9e0c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242877271,
-    "wof:lastmodified":1566584543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chilcapamba",
     "wof:parent_id":421185495,
     "wof:placetype":"locality",

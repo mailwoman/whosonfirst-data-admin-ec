@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.05166,-3.28996,-79.01166,-3.24996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510892456835: \"87564f58-d068-4367-80ea-dcbacc6095f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3652854
+        "gn:id":3652854,
+        "ovtr:id":"87564f58-d068-4367-80ea-dcbacc6095f5"
     },
     "wof:country":"EC",
     "wof:geomhash":"c36a03fe5eee329d78940d3c13cfac69",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293009307,
-    "wof:lastmodified":1566583985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pucalpa",
     "wof:parent_id":421186367,
     "wof:placetype":"locality",

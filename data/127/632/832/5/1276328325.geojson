@@ -26,6 +26,12 @@
     "lbl:bbox":"-80.68667,-1.98667,-80.64667,-1.94667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954842879148: \"3662f926-2cdd-46b9-a746-4c099ca1f425\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3660354
+        "gn:id":3660354,
+        "ovtr:id":"3662f926-2cdd-46b9-a746-4c099ca1f425"
     },
     "wof:country":"EC",
     "wof:geomhash":"bc2ca73c6e2f4e46ff89d55bdf99d36a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276328325,
-    "wof:lastmodified":1566584104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bambil Callao",
     "wof:parent_id":1108572401,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.59534,-4.00001,-79.55534,-3.96001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758825254992: \"7574333e-5bc1-44bc-b872-292b8c240c2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3650274
+        "gn:id":3650274,
+        "ovtr:id":"7574333e-5bc1-44bc-b872-292b8c240c2f"
     },
     "wof:country":"EC",
     "wof:geomhash":"c8da159f8e9118e0b84e3f7284991b93",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276635749,
-    "wof:lastmodified":1566584144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vela Cruz",
     "wof:parent_id":1108571061,
     "wof:placetype":"locality",

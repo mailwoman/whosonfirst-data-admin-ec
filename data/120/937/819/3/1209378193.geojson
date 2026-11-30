@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.4992,-0.54856,-78.4592,-0.50856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144606052385: \"38e9759d-cb1f-4c22-94c3-954395acecb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3656101
+        "gn:id":3656101,
+        "ovtr:id":"38e9759d-cb1f-4c22-94c3-954395acecb9"
     },
     "wof:country":"EC",
     "wof:geomhash":"9c6e96090a8ca61cc4b15481da607d80",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209378193,
-    "wof:lastmodified":1566584176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Ana de Pedregal",
     "wof:parent_id":85632261,
     "wof:placetype":"locality",

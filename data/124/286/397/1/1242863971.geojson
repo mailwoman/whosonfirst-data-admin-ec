@@ -26,6 +26,12 @@
     "lbl:bbox":"-79.37683,-0.03169,-79.33683,0.00831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554343105513: \"7ea50373-8828-4eb5-beff-20578976ca52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472354
+        "gn:id":8472354,
+        "ovtr:id":"7ea50373-8828-4eb5-beff-20578976ca52"
     },
     "wof:country":"EC",
     "wof:geomhash":"d4868dc7fd932aeacfb9a5657d495a80",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242863971,
-    "wof:lastmodified":1566584545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flor del Valle",
     "wof:parent_id":1108570759,
     "wof:placetype":"locality",

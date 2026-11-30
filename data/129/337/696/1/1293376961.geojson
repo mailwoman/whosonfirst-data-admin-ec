@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.85524,-4.1464,-79.81524,-4.1064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253133415985: \"736fec1f-f2ee-4cc9-8fdc-9cfc59b4063c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3654577
+        "gn:id":3654577,
+        "ovtr:id":"736fec1f-f2ee-4cc9-8fdc-9cfc59b4063c"
     },
     "wof:country":"EC",
     "wof:geomhash":"2cfcf6a694af9e1281d0622c6bd08586",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293376961,
-    "wof:lastmodified":1566583995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lucarqui",
     "wof:parent_id":1108571061,
     "wof:placetype":"locality",

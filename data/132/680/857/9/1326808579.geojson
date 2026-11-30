@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.41389,0.25233,-78.37389,0.29233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576683016993: \"81c6a289-4009-46b8-a64d-7151a4991ffa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8470032
+        "gn:id":8470032,
+        "ovtr:id":"81c6a289-4009-46b8-a64d-7151a4991ffa"
     },
     "wof:country":"EC",
     "wof:geomhash":"ca07baebe078657a4f2c82a26658438e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326808579,
-    "wof:lastmodified":1566583798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cambugan",
     "wof:parent_id":421171751,
     "wof:placetype":"locality",

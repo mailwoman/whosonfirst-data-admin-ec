@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.74284,0.18137,-78.70284,0.22137",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324163090661: \"dcd95ee1-cbb8-4111-b206-3fe4a2411837\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8470550
+        "gn:id":8470550,
+        "ovtr:id":"dcd95ee1-cbb8-4111-b206-3fe4a2411837"
     },
     "wof:country":"EC",
     "wof:geomhash":"8f0012d18016bcf95879519b18b2c9d3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277152837,
-    "wof:lastmodified":1566584114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bellavista Alto",
     "wof:parent_id":421188131,
     "wof:placetype":"locality",

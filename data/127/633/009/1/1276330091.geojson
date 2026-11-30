@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.09401,-3.82346,-80.05401,-3.78346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607507025904: \"4fb48b93-29b1-40e5-be2b-508898d3acb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3653030
+        "gn:id":3653030,
+        "ovtr:id":"4fb48b93-29b1-40e5-be2b-508898d3acb1"
     },
     "wof:country":"EC",
     "wof:geomhash":"80f9284f591d4400a5e550c8c0c6810a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276330091,
-    "wof:lastmodified":1566584095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Platanillos",
     "wof:parent_id":1108570011,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.85333,-2.98667,-78.81333,-2.94667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565767155104: \"865e2e8a-4b54-4e20-aec5-7a5d29af394e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3660405
+        "gn:id":3660405,
+        "ovtr:id":"865e2e8a-4b54-4e20-aec5-7a5d29af394e"
     },
     "wof:country":"EC",
     "wof:geomhash":"90f694a3219764b593e3e54d4180b985",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276772143,
-    "wof:lastmodified":1566584137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagpancel",
     "wof:parent_id":1108569603,
     "wof:placetype":"locality",

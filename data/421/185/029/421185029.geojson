@@ -13,6 +13,12 @@
     "lbl:bbox":"-76.95577,-0.39891,-76.75577,-0.19891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193364243797: \"4097191a-0d49-4562-924f-cd2a7287cbd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,6 +73,7 @@
     "wof:concordances":{
         "gn:id":3655141,
         "gp:id":26810094,
+        "ovtr:id":"4097191a-0d49-4562-924f-cd2a7287cbd5",
         "qs_pg:id":1017004,
         "wd:id":"Q1992899",
         "wk:page":"Joya de los Sachas Canton"
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":421185029,
-    "wof:lastmodified":1582351945,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Joya de Los Sachas",
     "wof:parent_id":421178137,
     "wof:placetype":"localadmin",

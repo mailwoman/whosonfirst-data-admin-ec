@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.49048,-3.3678,-78.45048,-3.3278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647337085894: \"51527579-3049-4d46-a892-b314732a2248\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3760483
+        "gn:id":3760483,
+        "ovtr:id":"51527579-3049-4d46-a892-b314732a2248"
     },
     "wof:country":"EC",
     "wof:geomhash":"1809ca54f498baa72628c037bf0b3a6f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327104961,
-    "wof:lastmodified":1566583862,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Luis Tsunkil",
     "wof:parent_id":1108569641,
     "wof:placetype":"locality",

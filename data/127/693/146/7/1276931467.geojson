@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.44997,-0.51247,-79.40997,-0.47247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185342640681: \"ecc6284a-9ec5-4635-8e16-29ad8abdb795\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472531
+        "gn:id":8472531,
+        "ovtr:id":"ecc6284a-9ec5-4635-8e16-29ad8abdb795"
     },
     "wof:country":"EC",
     "wof:geomhash":"12181fa59bc78439d365204ee513ad1a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276931467,
-    "wof:lastmodified":1566584102,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Vicente de Nila",
     "wof:parent_id":421190535,
     "wof:placetype":"locality",

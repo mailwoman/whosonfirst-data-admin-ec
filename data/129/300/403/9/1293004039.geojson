@@ -28,6 +28,12 @@
     "lbl:bbox":"-79.05506,-3.36373,-79.01506,-3.32373",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8569718658140: \"9331329b-a845-499b-8004-c3b5b555be1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3651144
+        "gn:id":3651144,
+        "ovtr:id":"9331329b-a845-499b-8004-c3b5b555be1e"
     },
     "wof:country":"EC",
     "wof:geomhash":"209481c6f1cc281372c7be8f8818c98f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293004039,
-    "wof:lastmodified":1566583986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sharqui",
     "wof:parent_id":421186367,
     "wof:placetype":"locality",

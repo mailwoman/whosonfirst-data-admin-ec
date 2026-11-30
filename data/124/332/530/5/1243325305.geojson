@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.69382,-3.77332,-78.65382,-3.73332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514811308284: \"7c1134a7-35f0-4bd6-a227-235275803bca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3760356
+        "gn:id":3760356,
+        "ovtr:id":"7c1134a7-35f0-4bd6-a227-235275803bca"
     },
     "wof:country":"EC",
     "wof:geomhash":"c61fce30490f39e6a6ce5f5c58857c8c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243325305,
-    "wof:lastmodified":1566584579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muchine",
     "wof:parent_id":1108573331,
     "wof:placetype":"locality",
